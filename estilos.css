@@ -1,0 +1,140 @@
+/* Aurum Pre-Academy: estilo de la página original (Google Sites)
+   barra negra, banner oscurecido, títulos condensados en mayúsculas, fondo blanco y botones amarillos */
+@font-face{font-family:"Gotrek";src:local("Gotrek"),url("Gotrek.otf"),url("Gotrek.ttf");font-display:swap}
+
+:root{
+  color-scheme:light dark;
+  --fondo:#fff; --tinta:#1f1f1f; --gris:#5f5f5f; --franja:#f3f3f3;
+  --barra:#000; --amarillo:#ffd60a; --filtro-logo:brightness(0);
+  --linea:rgba(0,0,0,.14);
+  --titulo:"Oswald","Gotrek","Arial Narrow","Liberation Sans Narrow",Impact,sans-serif;
+  --texto:"Open Sans","Segoe UI",system-ui,Arial,sans-serif;
+}
+/* tema oscuro: sigue el del sistema; la barra, el menú, el logo y los botones no cambian de color */
+@media (prefers-color-scheme:dark){
+  :root{--fondo:#0d0d0d;--tinta:#ececec;--gris:#a5a5a5;--franja:#1a1a1a;--linea:rgba(255,255,255,.16);--filtro-logo:none}
+  .banner::after{background:rgba(0,0,0,.65)}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;background:var(--fondo)}
+body{color:var(--tinta);font:400 1rem/1.7 var(--texto);min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;transition:opacity .25s}
+html.cargando main{opacity:0}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--amarillo);outline-offset:3px}
+svg.i{width:1.15em;height:1.15em;fill:currentColor;flex:none}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;text-transform:uppercase;line-height:1.25;text-wrap:balance}
+
+/* ---------- barra superior negra ---------- */
+.barra{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:.6rem;height:56px;padding:0 clamp(.4rem,2vw,1.5rem);background:var(--barra);color:#fff}
+.rayas,.lupa{display:grid;place-items:center;width:44px;height:44px;font-size:1.2rem}
+.rayas:hover,.lupa:hover{opacity:.7}
+.logo img{height:30px;width:auto;max-width:110px;object-fit:contain}
+.enlaces{display:flex;gap:clamp(1.2rem,3vw,2.2rem);margin-left:auto;margin-right:.6rem}
+.enlaces a{font:400 .95rem/1 var(--titulo);text-transform:uppercase;letter-spacing:.06em;padding:.7rem 0;border-bottom:2px solid transparent}
+.enlaces a:hover,.enlaces a[aria-current]{border-color:#fff}
+
+/* ---------- menú lateral negro ---------- */
+.menu{position:fixed;inset:0 auto 0 0;margin:0;padding:0;width:min(300px,78vw);height:100vh;height:100dvh;max-height:none;max-width:none;color:#fff;border:0;border-radius:0;overflow:hidden;background:#000}
+.menu[open]{animation:entra .25s ease-out}
+.menu::backdrop{background:rgba(0,0,0,.55)}
+@keyframes entra{from{transform:translateX(-40px);opacity:0}}
+.menu-dentro{height:100%;overflow-y:auto;padding:.5rem 0 1.4rem}
+.cerrar{display:grid;place-items:center;width:44px;height:44px;margin:.3rem 0 .6rem .3rem;font-size:1.2rem}
+.menu hr,.menu-titulo,.menu-tarjeta,.iconos{display:none}
+.menu-logo{display:block;width:min(130px,46%);max-height:130px;object-fit:contain;margin:.2rem auto 1.3rem;filter:none}
+.menu nav a{display:flex;align-items:center;padding:.55rem 1.5rem;font-size:.95rem}
+.menu nav a svg{display:none}
+.menu nav a:hover{background:rgba(255,255,255,.12)}
+.menu nav a[aria-current]{background:transparent;color:var(--amarillo);border:2px solid var(--amarillo);font-weight:600;width:fit-content;margin-left:.9rem;padding:.42rem .5rem}
+.menu nav a.destacado{margin-top:.6rem;color:var(--amarillo);font-weight:700}
+
+/* ---------- buscador ---------- */
+.buscador{width:min(620px,calc(100vw - 24px));max-width:none;max-height:80vh;margin:70px auto auto;padding:0;background:var(--fondo);color:var(--tinta);border:0;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.buscador::backdrop{background:rgba(0,0,0,.55)}
+.buscar-fila{display:flex;align-items:center;border-bottom:1px solid var(--linea)}
+.buscar-fila input{flex:1;min-width:0;font:inherit;color:inherit;background:none;border:0;padding:.9rem 1.1rem}
+.buscar-fila button{width:50px;height:50px;display:grid;place-items:center}
+#resultados{list-style:none}
+#resultados li+li{border-top:1px solid var(--linea)}
+#resultados a{display:block;padding:.8rem 1.1rem;line-height:1.5}
+#resultados a:hover{background:var(--franja)}
+#resultados b{display:block;font-family:var(--titulo);font-weight:400;text-transform:uppercase;font-size:.95rem}
+#resultados span{font-size:.9rem;color:var(--gris)}
+.nada{padding:1rem 1.1rem;color:var(--gris)}
+
+/* ---------- banner con foto oscurecida ---------- */
+.banner{position:relative;display:grid;place-items:center;height:clamp(300px,52vw,520px);overflow:hidden;background:#222}
+.banner>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.banner::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.58)}
+.banner-texto{position:relative;z-index:1;text-align:center;padding:0 1rem;color:#fff}
+.banner h1{font-size:clamp(1.9rem,6.5vw,3.6rem);letter-spacing:.01em}
+.banner h1 span{display:inline}
+.lema{font-style:italic;font-size:clamp(.9rem,2.2vw,1.2rem);margin-top:1.4rem}
+
+/* ---------- contenido ---------- */
+.bloque{width:100%;max-width:960px;margin:0 auto;padding:clamp(2rem,6vw,4rem) 1.4rem}
+.centro{text-align:center}
+h2{font-size:clamp(1.5rem,4.4vw,2rem);margin-bottom:1.2rem}
+h3{font-size:clamp(1.05rem,2.6vw,1.25rem);margin-bottom:.7rem}
+h1.titulo{font-size:clamp(1.6rem,5vw,2.3rem);margin-bottom:1.4rem}
+.cursiva{font-style:italic}
+.parrafo{white-space:pre-line;font-size:.92rem;line-height:1.75}
+.parrafo+.parrafo{margin-top:1.2rem}
+.centro>.cursiva{font-size:.9rem;max-width:62ch;margin:0 auto}
+
+/* título, imagen y luego el texto, uno debajo del otro */
+.pila{text-align:left}
+.pila h3{font-size:clamp(1.3rem,4vw,1.7rem);margin-bottom:1rem}
+.pila .foto{width:100%;max-width:560px;height:auto;margin-bottom:1.2rem}
+.logo-historia{width:220px;max-width:100%;height:auto;margin:0 auto 1.4rem;filter:var(--filtro-logo)}
+.materias{list-style:none;font-size:.92rem;line-height:1.9}
+.materias li{position:relative;padding-left:1.1rem}
+.materias li::before{content:"";position:absolute;left:0;top:50%;width:.4rem;height:.4rem;transform:translateY(-50%);background:var(--tinta);border-radius:50%}
+.preguntas p{max-width:44ch;margin:0 auto;font-size:.9rem}
+.preguntas p a{display:block;margin:.5rem 0;overflow-wrap:anywhere}
+.preguntas .boton{margin-top:2rem}
+
+.interior .bloque{max-width:820px;padding-top:clamp(1.4rem,4vw,2.4rem);padding-bottom:clamp(1.4rem,4vw,2.4rem)}
+.interior .foto{width:100%;max-width:420px;height:auto;margin:1.4rem 0}
+.lema-amarillo{font-weight:700;font-size:1rem;margin-bottom:.8rem}
+.ayuda{color:var(--gris);font-size:.85rem;margin-top:-.6rem}
+
+/* botón amarillo, siempre centrado */
+.boton{display:flex;align-items:center;justify-content:center;width:100%;max-width:300px;margin:0 auto;font:600 .9rem/1.3 var(--texto);text-align:center;padding:.65rem 1.2rem;background:var(--amarillo);color:#1a1400;border:1px solid #b89600;transition:background .2s}
+.boton:hover{background:#ffe24d}
+
+/* redes: botones de color */
+.redes{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.redes a{width:min(210px,calc(50% - .4rem));transition:transform .15s}
+.redes a:hover{transform:scale(1.03)}
+.redes img{width:100%;height:auto;aspect-ratio:1100/293;object-fit:contain}
+
+/* fundadores en fila */
+.fundadores{display:flex;flex-wrap:wrap;gap:1.4rem 1rem;margin-top:1.4rem;text-align:center}
+.fundadores a{width:calc(33.33% - .7rem);max-width:130px}
+.fundadores img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;transition:opacity .15s}
+.fundadores a:hover img{opacity:.85}
+.fundadores span{display:block;margin-top:.5rem;font-weight:700;font-style:italic;font-size:.9rem;overflow-wrap:anywhere}
+
+/* franja gris clara */
+.unete{max-width:none;background:var(--franja);color:var(--tinta);text-align:center;margin-top:1rem}
+.unete h2{font-size:1.15rem;margin-bottom:.5rem}
+.unete p{margin-bottom:1.4rem;font-size:.85rem;font-weight:700}
+.unete .boton{margin:0 auto}
+
+footer{text-align:center;padding:1.6rem 1.25rem;font-size:.8rem;color:var(--gris);border-top:1px solid var(--linea)}
+footer p:first-child{color:var(--tinta)}
+.aviso{position:fixed;z-index:40;left:50%;bottom:1.25rem;transform:translateX(-50%);width:max-content;max-width:calc(100% - 2rem);background:#000;color:#fff;padding:.8rem 1.2rem;text-align:center;font-size:.9rem;line-height:1.4}
+
+@media (max-width:760px){
+  .enlaces{display:none}
+  .lupa{margin-left:auto}
+  .parrafo,.materias,.centro>.cursiva{font-size:.82rem}
+}
+@media (max-width:480px){
+  .bloque{padding-left:1rem;padding-right:1rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
