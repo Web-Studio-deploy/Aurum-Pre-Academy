@@ -48,3 +48,12 @@ PENDIENTE DE LLENAR EN EL EDITOR
 - Enlaces de WhatsApp, Instagram, X, YouTube y Facebook
 
 No compartas tu token ni lo escribas dentro de ningún archivo.
+
+APP INSTALABLE (PWA)
+- La web se puede instalar desde el navegador: en Chrome/Edge (PC y Android) aparece el
+  botón "Instalar app" en la página y el ícono de instalar en la barra de direcciones.
+  En iPhone (Safari): Compartir > "Añadir a pantalla de inicio".
+- El ícono es el logo en círculo (icon-192/512.png y versiones maskable).
+- Funciona solo con https (GitHub Pages lo es). Si cambias archivos y no ves los cambios,
+  sube la versión: en sw.js cambia 'aurum-v1' por 'aurum-v2'.
+- El texto editado desde admin.html se actualiza solo (content.json se pide siempre primero a la red).
