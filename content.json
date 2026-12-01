@@ -39,12 +39,12 @@
       {
         "nombre": "WhatsApp",
         "imagen": "btn-whatsapp.png",
-        "enlace": ""
+        "enlace": "https://chat.whatsapp.com/HO6MRfCPO2o93n0HT0Sw1u?s=cl&p=a&iam=2"
       },
       {
         "nombre": "Instagram",
         "imagen": "btn-instagram.png",
-        "enlace": ""
+        "enlace": "https://www.instagram.com/aurumpreacademy?fqnt=MWp2ZXpsbm9mM2ZqdA=="
       },
       {
         "nombre": "X",
@@ -59,7 +59,7 @@
       {
         "nombre": "Facebook",
         "imagen": "btn-facebook.png",
-        "enlace": ""
+        "enlace": "https://www.facebook.com/share/1AATp4dGzp/"
       }
     ],
     "boton": "Equipo"
