@@ -125,6 +125,7 @@ var CAMPOS = [
   ['3. Historia y redes sociales', [
     ['texto','historia.titulo','Título'],
     ['largo','historia.texto','Nuestra historia','Deja una línea en blanco para separar párrafos.'],
+    ['imagen','historia.logo','Imagen cuadrada de arriba (reemplaza el logo)','Usa una imagen cuadrada.'],
     ['imagen','historia.imagen','Cuarta imagen'],
     ['texto','historia.unete','Pregunta antes de las redes'],
     ['redes','historia.redes'],
@@ -152,7 +153,6 @@ var CAMPOS = [
     ['imagen','logo','Logo (barra superior y menú)','Usa un PNG sin fondo, en blanco o amarillo.'],
     ['texto','marca','Nombre de la academia'],
     ['texto','menu.titulo','Título del menú'],
-    ['texto','menu.inscribir','Texto del botón de inscripción del menú'],
     ['texto','pie.linea1','Pie de página, línea 1'],
     ['texto','pie.linea2','Pie de página, línea 2']
   ]]
@@ -271,6 +271,7 @@ function usar(j) {
   }
   // un content.json del diseño anterior se completa con los campos nuevos
   j.logo = j.logo || 'logo.png';
+  j.historia.logo = j.historia.logo || 'historia-logo.jpg';
   j.menu = j.menu || { titulo: 'Menú', inscribir: 'Inscríbete' };
   datos = j; cambios = false; dibujar();
 }

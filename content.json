@@ -31,19 +31,20 @@
   },
   "historia": {
     "titulo": "Historia",
-    "texto": "Un 9 de septiembre del año 2026, en el aula de 5to E de la I.E. T.T.E. Miguel Cortés del Castillo, durante una conversación entre un compañero de salón, nació la idea de aplicar todo lo aprendido durante los 5 años de estudio en secundaria, ya que nos habíamos percatado de que a la mayoría de estudiantes no les quedaba claro lo que se les enseñaba. Muchos no comprendían ciertos temas, y es ahí donde encontramos una solución al problema. Así nació \"Aurum\", una mini academia fundada por un equipo de tres estudiantes de quinto de secundaria, dirigida a aquellos que desean aprender más de lo que ya hacen. Nosotros sabemos y hemos vivido el miedo de no ingresar a una universidad para continuar estudiando; por eso estamos dispuestos a apoyar y reforzar los conocimientos de los estudiantes que en un futuro postularán.",
+    "texto": "Un 9 de septiembre del año 2026, en el aula de 5to E de la I.E. T.T.E. Miguel Cortés del Castillo, durante una conversación entre un compañero de salón, nació la idea de aplicar todo lo aprendido durante los 5 años de estudio en secundaria, ya que nos habíamos percatado de que a la mayoría de estudiantes no les quedaba claro lo que se les enseñaba. Muchos no comprendían ciertos temas, y es ahí donde encontramos una solución al problema.\n\nAsí nació \"Aurum\", una mini academia fundada por un equipo de tres estudiantes de quinto de secundaria, dirigida a aquellos que desean aprender más de lo que ya hacen. Nosotros sabemos y hemos vivido el miedo de no ingresar a una universidad para continuar estudiando; por eso estamos dispuestos a apoyar y reforzar los conocimientos de los estudiantes que en un futuro postularán.",
+    "logo": "historia-logo.jpg",
     "imagen": "laptop.jpg",
     "unete": "¿Te gustaría formar parte de nosotros?",
     "redes": [
       {
         "nombre": "WhatsApp",
         "imagen": "btn-whatsapp.png",
-        "enlace": "https://wa.me/51977368277?text=Hola!%20Quisiera%20inscribirme%20a%20Aurum"
+        "enlace": ""
       },
       {
         "nombre": "Instagram",
         "imagen": "btn-instagram.png",
-        "enlace": "https://www.instagram.com/aurumpreacademy?dmpr=MWp2ZXpsbm9mM2ZqdA=="
+        "enlace": ""
       },
       {
         "nombre": "X",
@@ -58,7 +59,7 @@
       {
         "nombre": "Facebook",
         "imagen": "btn-facebook.png",
-        "enlace": "https://www.facebook.com/share/1FvZFXkSFY/"
+        "enlace": ""
       }
     ],
     "boton": "Equipo"
@@ -72,29 +73,29 @@
     "conoce1": "Somos un equipo de jóvenes, así como tú, que buscamos ayudar a aquellos que quieran reforzar y echar a volar sus conocimientos, para que aprendan un poco más día a día y para que logren todo aquello que quieren.",
     "conoce2": "Porque sabemos que, al igual que nosotros, tú también tienes metas que buscas cumplir, y juntos lo lograremos.",
     "contactoTitulo": "Contáctanos",
-    "contactoAyuda": "",
+    "contactoAyuda": "Toca una foto para escribirle por WhatsApp.",
     "fundadores": [
       {
         "nombre": "Joel",
-        "foto": "foto-1795710278180-1.jpg",
-        "telefono": "977368277"
+        "foto": "sin-foto.png",
+        "telefono": ""
       },
       {
         "nombre": "Yeyo",
         "foto": "sin-foto.png",
-        "telefono": "956729567"
+        "telefono": ""
       },
       {
         "nombre": "Fegnec",
         "foto": "sin-foto.png",
-        "telefono": "973099185"
+        "telefono": ""
       }
     ],
     "mensajeFundador": "¡Hola! Quisiera información sobre Aurum Pre Academy.",
     "uneteTitulo": "Únete al equipo",
     "uneteTexto": "Escríbenos y asegura tu inscripción.",
     "boton": "Enviar solicitud",
-    "telefonoAcademia": "977 368 277",
+    "telefonoAcademia": "961 759 133",
     "mensajeInscripcion": "¡Hola! Quisiera inscribirme a Aurum Pre Academy"
   },
   "pie": {

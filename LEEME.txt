@@ -50,9 +50,10 @@ PENDIENTE DE LLENAR EN EL EDITOR
 No compartas tu token ni lo escribas dentro de ningún archivo.
 
 APP INSTALABLE (PWA)
-- La web se puede instalar desde el navegador: en Chrome/Edge (PC y Android) aparece el
-  botón "Instalar app" en la página y el ícono de instalar en la barra de direcciones.
-  En iPhone (Safari): Compartir > "Añadir a pantalla de inicio".
+- La web se puede instalar desde el navegador (ícono de instalar en la barra de direcciones
+  en Chrome/Edge; en iPhone: Compartir > "Añadir a pantalla de inicio").
+- El botón "Instalar app" del menú descarga el archivo aurum-class.apk. Sube ese archivo
+  al repositorio junto con los demás, con ese nombre exacto (todo en minúsculas).
 - El ícono es el logo en círculo (icon-192/512.png y versiones maskable).
 - Funciona solo con https (GitHub Pages lo es). Si cambias archivos y no ves los cambios,
   sube la versión: en sw.js cambia 'aurum-v1' por 'aurum-v2'.

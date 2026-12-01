@@ -48,8 +48,8 @@ h1,h2,h3{font-family:var(--titulo);font-weight:400;text-transform:uppercase;line
 .menu nav a{display:flex;align-items:center;padding:.55rem 1.5rem;font-size:.95rem}
 .menu nav a svg{display:none}
 .menu nav a:hover{background:rgba(255,255,255,.12)}
-.menu nav a[aria-current]{background:transparent;color:var(--amarillo);border:2px solid var(--amarillo);font-weight:600;width:fit-content;margin-left:.9rem;padding:.42rem .5rem}
-.menu nav a.destacado{margin-top:.6rem;color:var(--amarillo);font-weight:700}
+.menu nav a[aria-current]{background:transparent;color:var(--amarillo);font-weight:700}
+.menu nav a.destacado{margin-top:.6rem}
 
 /* ---------- buscador ---------- */
 .buscador{width:min(620px,calc(100vw - 24px));max-width:none;max-height:80vh;margin:70px auto auto;padding:0;background:var(--fondo);color:var(--tinta);border:0;box-shadow:0 10px 40px rgba(0,0,0,.35)}
@@ -89,7 +89,7 @@ h1.titulo{font-size:clamp(1.6rem,5vw,2.3rem);margin-bottom:1.4rem}
 .pila{text-align:left}
 .pila h3{font-size:clamp(1.3rem,4vw,1.7rem);margin-bottom:1rem}
 .pila .foto{width:100%;max-width:560px;height:auto;margin-bottom:1.2rem}
-.logo-historia{width:220px;max-width:100%;height:auto;margin:0 auto 1.4rem;filter:var(--filtro-logo)}
+.logo-historia{display:block;width:260px;max-width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;margin:0 auto 1.4rem}
 .materias{list-style:none;font-size:.92rem;line-height:1.9}
 .materias li{position:relative;padding-left:1.1rem}
 .materias li::before{content:"";position:absolute;left:0;top:50%;width:.4rem;height:.4rem;transform:translateY(-50%);background:var(--tinta);border-radius:50%}

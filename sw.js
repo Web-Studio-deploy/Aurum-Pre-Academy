@@ -1,7 +1,7 @@
 /* Aurum Pre-Academy: service worker (permite instalar la web y abrirla sin conexión) */
-var VERSION = 'aurum-v1';
+var VERSION = 'aurum-v3';
 var BASICOS = ['./', 'index.html', 'historia.html', 'equipo.html', 'estilos.css', 'app.js', 'pwa.js',
-  'content.json', 'logo.png', 'icon-192.png', 'icon-512.png'];
+  'content.json', 'logo.png', 'historia-logo.jpg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) {
@@ -18,6 +18,7 @@ self.addEventListener('activate', function (e) {
 self.addEventListener('fetch', function (e) {
   var req = e.request, url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin) return;       // solo archivos propios
+  if (url.pathname.slice(-4) === '.apk') return;                               // la descarga va directa
   if (url.pathname.slice(-10) === 'admin.html') return;                      // el editor va siempre en vivo
 
   // Páginas y content.json: primero la red (para ver los cambios del editor), si falla, lo guardado
